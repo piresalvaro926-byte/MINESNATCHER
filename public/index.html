@@ -97,11 +97,38 @@
           <span class="eyebrow">MOJANG PUBLIC PROFILE API</span>
           <h2>PLAYER LOOKUP</h2>
           <p>Search for a Minecraft Java username to retrieve its public UUID.</p>
+
           <form id="playerForm">
             <input id="username" placeholder="Enter Minecraft username..." maxlength="16" required>
             <button class="primary-btn">SEARCH PLAYER →</button>
           </form>
+
           <div id="playerResult" class="result"></div>
+
+          <div id="viewerSection" class="viewer-section" hidden>
+            <div class="viewer-heading">
+              <div>
+                <span class="eyebrow">INTERACTIVE 3D MODEL</span>
+                <h3>PLAYER SKIN VIEWER</h3>
+              </div>
+              <span class="viewer-live">● 3D READY</span>
+            </div>
+
+            <div class="viewer-frame">
+              <canvas id="skinViewer" aria-label="Interactive 3D Minecraft character"></canvas>
+              <div id="viewerLoading" class="viewer-loading">LOADING 3D PLAYER...</div>
+            </div>
+
+            <div class="viewer-controls">
+              <button type="button" id="rotateLeft" aria-label="Rotate left">↶</button>
+              <button type="button" id="rotateRight" aria-label="Rotate right">↷</button>
+              <button type="button" id="zoomIn" aria-label="Zoom in">＋</button>
+              <button type="button" id="zoomOut" aria-label="Zoom out">－</button>
+              <button type="button" id="resetViewer">RESET VIEW</button>
+            </div>
+
+            <p class="viewer-hint">DRAG TO ROTATE · SCROLL OR PINCH TO ZOOM</p>
+          </div>
         </div>
       </section>
 
@@ -149,6 +176,7 @@
     </main>
   </div>
 
+  <script src="https://cdn.jsdelivr.net/npm/skinview3d@3.4.2/bundles/skinview3d.bundle.js"></script>
   <script src="/app.js"></script>
 </body>
 </html>
