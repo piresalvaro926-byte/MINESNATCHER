@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b09">
+  <title>MINESNATCHER | Minecraft Intelligence</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-icon">⬡</span>
+        <span>MINESNATCHER</span>
+      </div>
+
+      <p class="nav-label">MAIN MENU</p>
+      <button class="nav-item active" data-page="dashboard">◈ Dashboard</button>
+      <button class="nav-item" data-page="lookup">⌕ Player Lookup</button>
+      <button class="nav-item" data-page="server">⌘ Server Status</button>
+      <button class="nav-item" data-page="security">⬡ Security Center</button>
+      <button class="nav-item" data-page="about">ⓘ About</button>
+
+      <div class="sidebar-bottom">
+        <span class="status-dot"></span>
+        SYSTEM INTERFACE
+        <small>MINESNATCHER v1.0</small>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <span class="eyebrow">MINECRAFT INTELLIGENCE PLATFORM</span>
+          <h1 id="pageTitle">Dashboard</h1>
+        </div>
+        <div class="online-label">
+          <span class="status-dot"></span> SYSTEM ONLINE
+        </div>
+      </header>
+
+      <section id="dashboard" class="page active">
+        <div class="hero">
+          <div>
+            <span class="eyebrow">WELCOME TO THE NETWORK</span>
+            <h2>KNOW YOUR<br><span>BLOCK WORLD.</span></h2>
+            <p>Public Minecraft profile intelligence and server monitoring in one place.</p>
+            <button class="primary-btn" data-go="lookup">START PLAYER LOOKUP →</button>
+          </div>
+          <div class="hero-symbol">⬡</div>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card">
+            <span>PLATFORM</span>
+            <strong>JAVA</strong>
+            <small>Minecraft Edition</small>
+          </article>
+          <article class="stat-card">
+            <span>PROFILE LOOKUP</span>
+            <strong>READY</strong>
+            <small>Public profile search</small>
+          </article>
+          <article class="stat-card">
+            <span>SERVER STATUS</span>
+            <strong>READY</strong>
+            <small>Public server monitoring</small>
+          </article>
+        </div>
+
+        <h3 class="section-title">INTELLIGENCE TOOLS</h3>
+        <div class="tools-grid">
+          <article class="tool-card">
+            <span>⌕</span>
+            <h3>Player Lookup</h3>
+            <p>Find public Minecraft Java usernames and UUIDs.</p>
+            <button data-go="lookup">OPEN TOOL →</button>
+          </article>
+          <article class="tool-card">
+            <span>⌘</span>
+            <h3>Server Status</h3>
+            <p>Check whether a public Java server is online.</p>
+            <button data-go="server">OPEN TOOL →</button>
+          </article>
+          <article class="tool-card">
+            <span>⬡</span>
+            <h3>Security Center</h3>
+            <p>Review defensive server security practices.</p>
+            <button data-go="security">OPEN TOOL →</button>
+          </article>
+        </div>
+      </section>
+
+      <section id="lookup" class="page">
+        <div class="panel">
+          <span class="eyebrow">MOJANG PUBLIC PROFILE API</span>
+          <h2>PLAYER LOOKUP</h2>
+          <p>Search for a Minecraft Java username to retrieve its public UUID.</p>
+          <form id="playerForm">
+            <input id="username" placeholder="Enter Minecraft username..." maxlength="16" required>
+            <button class="primary-btn">SEARCH PLAYER →</button>
+          </form>
+          <div id="playerResult" class="result"></div>
+        </div>
+      </section>
+
+      <section id="server" class="page">
+        <div class="panel">
+          <span class="eyebrow">PUBLIC JAVA SERVER MONITOR</span>
+          <h2>SERVER STATUS</h2>
+          <p>Check the public status of a Minecraft Java server.</p>
+          <form id="serverForm">
+            <input id="serverAddress" placeholder="play.example.com" required>
+            <button class="primary-btn">CHECK SERVER →</button>
+          </form>
+          <div id="serverResult" class="result"></div>
+        </div>
+      </section>
+
+      <section id="security" class="page">
+        <div class="panel">
+          <span class="eyebrow">DEFENSIVE SECURITY</span>
+          <h2>SECURITY CENTER</h2>
+          <p>Use this checklist to improve the security of servers you own or administer.</p>
+          <div class="checklist">
+            <label><input type="checkbox"> Keep Minecraft and server software updated.</label>
+            <label><input type="checkbox"> Use a trusted server hosting provider.</label>
+            <label><input type="checkbox"> Enable whitelist where appropriate.</label>
+            <label><input type="checkbox"> Use strong administrator passwords.</label>
+            <label><input type="checkbox"> Back up your world regularly.</label>
+            <label><input type="checkbox"> Review operator permissions.</label>
+          </div>
+          <p class="notice">Only perform security testing on servers you own or have permission to assess.</p>
+        </div>
+      </section>
+
+      <section id="about" class="page">
+        <div class="panel">
+          <span class="eyebrow">ABOUT THE PLATFORM</span>
+          <h2>MINESNATCHER</h2>
+          <p>A Minecraft public-information and defensive security dashboard.</p>
+          <p>MINESNATCHER does not retrieve passwords, session tokens, or private account data. It cannot check every server's private ban database.</p>
+          <p class="notice">Built for responsible Minecraft community use.</p>
+        </div>
+      </section>
+
+      <footer>MINESNATCHER © 2026 · BUILT FOR THE BLOCK WORLD</footer>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
